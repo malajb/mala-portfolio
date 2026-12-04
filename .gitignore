@@ -1,0 +1,9 @@
+# Keep private HR/biodata PDFs out of version control
+*.pdf
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
